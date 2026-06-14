@@ -1,0 +1,13 @@
+/target/
+/dist/
+*.WebView2/
+/docs/
+
+# Local scratch files from development sessions.
+/calculator.html
+/sku-*.png
+
+# Local environment and logs.
+.env
+*.log
+*.tmp
